@@ -112,5 +112,11 @@ namespace Kalame_Yab
             }
 
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            var frm = new FrmGridView();
+            frm.ShowDialog();
+        }
     }
 }

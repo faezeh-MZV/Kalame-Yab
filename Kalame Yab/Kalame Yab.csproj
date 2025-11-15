@@ -46,16 +46,35 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="frmAddPersone.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddPersone.Designer.cs">
+      <DependentUpon>frmAddPersone.cs</DependentUpon>
+    </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmGridView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmGridView.Designer.cs">
+      <DependentUpon>FrmGridView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Personn.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmAddPersone.resx">
+      <DependentUpon>frmAddPersone.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmGridView.resx">
+      <DependentUpon>FrmGridView.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
